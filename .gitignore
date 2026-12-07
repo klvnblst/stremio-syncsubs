@@ -1,0 +1,12 @@
+data/
+logs/
+tools/
+companion.json
+node-path.txt
+node_modules/
+*.log
+__pycache__/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

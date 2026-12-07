@@ -1,0 +1,18 @@
+{
+  "port": 11452,
+  "lockPort": 11454,
+  "stremio": "",
+  "ffmpegDir": "",
+  "python": "",
+  "languages": [],
+  "maxOffsetSeconds": 120,
+  "sampleDurationSeconds": 600,
+  "preferEmbeddedSubsForLocalFiles": false,
+  "minZScore": 4.2,
+  "minPeakRatio": 1.55,
+  "minScore": 400,
+  "minSpeechSeconds": 10,
+  "wallBudgetSeconds": 22,
+  "stallTimeoutSeconds": 3.5,
+  "speechCacheMaxEntries": 25
+}

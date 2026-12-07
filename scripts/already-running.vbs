@@ -1,0 +1,1 @@
+CreateObject("WScript.Shell").Popup "Stremio was already running without the SyncSubs debug connection. Close Stremio completely (including the system tray icon, if present) and open it again using the 'Stremio SyncSubs' shortcut. Your original Stremio installation was not modified.", 0, "Stremio SyncSubs", 48

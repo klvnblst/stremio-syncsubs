@@ -1,0 +1,24 @@
+{
+  "name": "stremio-syncsubs",
+  "version": "1.0.0",
+  "description": "Local companion that automatically synchronizes external subtitles selected in the Stremio desktop player.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/companion.mjs",
+  "scripts": {
+    "start": "node src/companion.mjs --launch",
+    "attach": "node src/companion.mjs --attach-only",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "stremio",
+    "subtitles",
+    "sync",
+    "ffsubsync",
+    "accessibility",
+    "companion"
+  ]
+}
